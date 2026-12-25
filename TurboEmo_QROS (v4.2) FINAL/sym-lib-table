@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TurboEMO_QROS_Library") (type "KiCad") (uri "${KIPRJMOD}/libs/TurboEMO_QROS_Library.kicad_sym") (options "") (descr ""))
+)

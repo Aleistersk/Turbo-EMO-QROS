@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "TurboEmo_QROS_Library") (type "KiCad") (uri "${KIPRJMOD}/libs/TurboEmo_QROS_Library.pretty") (options "") (descr ""))
+)

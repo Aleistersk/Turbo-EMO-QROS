@@ -1,5 +1,5 @@
 # Turbo-EMO-QROS
-<B>Slovak Turbo EMO system for ATARI XC12 tape recorder.</B><BR>
+<B>Slovak Turbo EMO system for <A href="./XC12">ATARI XC12</A> tape recorder.</B><BR>
 Original schematic and wiring by the Slovak EMO-TEAM LEVICE (Ing. M. Žubor, Ing. P. Višňovský). (<A href="./TurboEMO Original">TurboEMO Original</A>)<BR>
 Designed in KiCAD.<BR>
 <P>

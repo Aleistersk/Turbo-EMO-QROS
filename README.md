@@ -32,7 +32,8 @@ Some useful documentation or little manuals You can find <A href="./DOCS">here</
 &nbsp&nbsp XC12 with metal flywheel for Turbo EMO Qros instalation and hard testing<BR>
 - Ing. Ladislav Matúš for QROS loader cartridge, schematics in EAGLE <BR>
 - EMKA user on PL ATARI forum for the schematics of Polish version of Turbo EMO variants with TESLA MH3ST2 replacement by 74ls132 <BR>
-- Project <A href="https://www.atari8.cz/">CALP</A> online web sites 
+- Project <A href="https://www.atari8.cz/">CALP</A> online web sites <BR>
+- Baktra for <A href="https://turgen.sourceforge.io/">TURGEN SOFTWARE</A> and implementation of Turbo EMO in TURGEN.
 <BR>
 <P>
 <B>LICENCE</B><BR>

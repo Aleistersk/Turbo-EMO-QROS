@@ -19,4 +19,4 @@ Here You can find:<BR>
 &nbsp <img width="752" height="480" alt="image" src="https://github.com/user-attachments/assets/61d12ba1-31be-470d-8438-f9c1cb68add5" /><BR>
 <P>
 Usage of PIP (QTOSDSK.COM), DET2000.QRO, QROS and QTOS software You can find on <A href="https://www.turiecfoto.sk/atari/ako-pouzivat-turbo-qros/">W1k web</A> 
-and in my <A href="./DOCS">DOCS folder</A> (only in Sk language for now). 
+and in my <A href="../DOCS">DOCS folder</A> (only in Sk language for now). 

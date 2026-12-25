@@ -1,7 +1,8 @@
 # Turbo-EMO-QROS
 <B>Slovak Turbo EMO system for ATARI XC12 tape recorder.</B><BR>
 Original schematic and wiring by the Slovak EMO-TEAM LEVICE (Ing. M. Žubor, Ing. P. Višňovský). (<A href="./TurboEMO Original">TurboEMO Original</A>)<BR>
-
+<P>
+<B>WARNING: All Turbo EMO projects use old, no-longer-manufactured <A href="./MH3ST2">TESLA MH3ST2</A> integrated circuits.</B>
 
 <I>Turbo EMO QROS 9600Bd with switches</I> (<A href="./TurboEmo_9600_Pr_Matus (v1.2b) FINAL">TurboEMO 9600 with switches</A>)<BR>
 <img width="1404" height="758" alt="TurboEmo_9600_Pr_Matus_TOP_MODELS (v1 2b)" src="https://github.com/user-attachments/assets/57e20377-875b-472a-b44c-01fc75439551" />
@@ -21,3 +22,5 @@ Turbo EMO QROS v4.2 is inspired and based on a schematics by EMO-TEAM, PCB desig
 <P>
 <B>LICENCE</B><BR>
 - All KiCad libs are licensed under CC-BY-SA 4.0 (<A href="./CC-BY-SA-4.0.txt">CC-BY-SA-4.0</A>)<BR>
+- All projects are open source and may be freely distributed, provided that the authors' names are credited.<BR>
+

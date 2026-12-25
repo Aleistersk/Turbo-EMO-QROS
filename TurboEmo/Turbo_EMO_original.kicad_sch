@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "Turbo Emo - pre klasický MGF")
-		(date "2025-11-14")
-		(rev "v1")
+		(date "2026-10-10")
+		(rev "v1.1")
 		(company "Aleister")
 		(comment 1 "Based on old Turbo EMO schematic by EMOTEAM")
 		(comment 2 "TurboEMO PL_compatible")
@@ -1190,7 +1190,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "74xx/74hc_hct74.pdf"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ls74a.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1583,7 +1583,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "74xx/74ls86.pdf"
+			(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2378,8 +2378,8 @@
 					)
 				)
 			)
-			(property "Value" ""
-				(at 0 0 0)
+			(property "Value" "MH3ST2"
+				(at 4.318 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2388,8 +2388,8 @@
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 0 0)
+			(property "Footprint" "ALEISTER_Library:MH3ST2"
+				(at -12.7 -11.176 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2399,8 +2399,8 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
-				(at 0 0 0)
+			(property "Datasheet" "http://www.teslakatalog.cz/MH3ST2.html"
+				(at 0.762 -13.462 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2411,6 +2411,17 @@
 				)
 			)
 			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Schmittov klopný obvod"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4051,6 +4062,39 @@
 					)
 				)
 			)
+			(property "Sim.Device" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Type" "POT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "resistor variable trimpot trimmer"
 				(at 0 0 0)
 				(show_name no)
@@ -4588,6 +4632,17 @@
 		)
 		(uuid "4262d5e1-eb8f-4b5b-9590-b0990195a730")
 	)
+	(text "Možnosť zlepšiť signál do MKO 74LS121 : \n-pridať kondenzátor 100pF medzi U3_Pin3+Pin12 a GND"
+		(exclude_from_sim no)
+		(at 167.386 125.984 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "45a0d5b3-9586-40a0-8d7b-845a5204c1ca")
+	)
 	(text "C10,C11,C12,C13,C14 - blokovacie kondenzátory"
 		(exclude_from_sim no)
 		(at 323.85 248.92 0)
@@ -4795,28 +4850,22 @@
 		(uuid "4b5b18c2-1ce8-47b9-8f13-190ce2d2f224")
 	)
 	(junction
+		(at 200.66 234.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fb0a275-1d64-4e8c-af8e-9e417a9c04f8")
+	)
+	(junction
 		(at 344.17 129.54)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "515cc6be-a052-461c-bdee-b5ebeead49ab")
 	)
 	(junction
-		(at 209.55 248.92)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "69a14ff1-349c-4bc0-b7fe-2577fc68d5ac")
-	)
-	(junction
 		(at 241.3 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "71adb3a1-235c-494f-88de-eea9ce87ee70")
-	)
-	(junction
-		(at 200.66 255.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "71ae2add-3fd8-4ef6-a9be-34ea5b3abc1e")
 	)
 	(junction
 		(at 125.73 95.25)
@@ -4841,12 +4890,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ffb0db3-e68d-4b28-b19e-b4e756ed3ca6")
-	)
-	(junction
-		(at 191.77 243.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8a8147f5-a1e9-4561-bb63-8adab1036a74")
 	)
 	(junction
 		(at 292.1 124.46)
@@ -5017,6 +5060,10 @@
 		(uuid "fe26d3aa-99d5-4603-bd74-8fa2aa589bcb")
 	)
 	(no_connect
+		(at 208.28 243.84)
+		(uuid "1239985a-507c-4230-a277-7ea8251cf534")
+	)
+	(no_connect
 		(at 331.47 90.17)
 		(uuid "12e31455-708b-40be-98a6-f2922f6722c7")
 	)
@@ -5031,6 +5078,10 @@
 	(no_connect
 		(at 356.87 90.17)
 		(uuid "8ebabd33-0786-46b7-a285-75733c395000")
+	)
+	(no_connect
+		(at 208.28 248.92)
+		(uuid "9285d909-3f5c-4327-b51e-f4aaa178a7f2")
 	)
 	(no_connect
 		(at 67.31 80.01)
@@ -5142,16 +5193,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 255.27) (xy 209.55 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0dcf7bba-3710-4cd2-afd1-3c1944ae72ed")
-	)
-	(wire
-		(pts
 			(xy 163.83 50.8) (xy 163.83 63.5)
 		)
 		(stroke
@@ -5192,16 +5233,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 248.92) (xy 209.55 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11906cab-8775-416e-b4c8-da0e367ed4a8")
-	)
-	(wire
-		(pts
 			(xy 120.65 95.25) (xy 125.73 95.25)
 		)
 		(stroke
@@ -5232,16 +5263,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 255.27) (xy 191.77 255.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13c0eb70-3b90-401e-8318-c7b1baaf5e38")
-	)
-	(wire
-		(pts
 			(xy 274.32 261.62) (xy 264.16 261.62)
 		)
 		(stroke
@@ -5249,16 +5270,6 @@
 			(type default)
 		)
 		(uuid "14310eb7-65ff-477b-ba30-92e025fba7f5")
-	)
-	(wire
-		(pts
-			(xy 200.66 255.27) (xy 209.55 255.27)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "147d0fe5-a862-427b-90ef-216b4aeaaf30")
 	)
 	(wire
 		(pts
@@ -5329,6 +5340,16 @@
 			(type default)
 		)
 		(uuid "1c259460-6c4e-49b1-b972-ff7db6b5c5e0")
+	)
+	(wire
+		(pts
+			(xy 200.66 234.95) (xy 200.66 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cc63674-86bf-4ac0-99ef-01daa1959bb4")
 	)
 	(wire
 		(pts
@@ -5682,16 +5703,6 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 248.92) (xy 209.55 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e5090b0-7dd4-4205-bf4e-8ef4256e0c2a")
-	)
-	(wire
-		(pts
 			(xy 252.73 124.46) (xy 259.08 124.46)
 		)
 		(stroke
@@ -5722,6 +5733,16 @@
 	)
 	(wire
 		(pts
+			(xy 212.09 234.95) (xy 200.66 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5380cdda-ba7a-4870-919d-89afa50e9e17")
+	)
+	(wire
+		(pts
 			(xy 217.17 76.2) (xy 158.75 76.2)
 		)
 		(stroke
@@ -5742,16 +5763,6 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 243.84) (xy 208.28 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55ddefca-3144-447a-b205-7a9cd3204874")
-	)
-	(wire
-		(pts
 			(xy 88.9 87.63) (xy 90.17 87.63)
 		)
 		(stroke
@@ -5769,6 +5780,16 @@
 			(type default)
 		)
 		(uuid "57415022-fcec-43a8-b1a6-879cf06a3e84")
+	)
+	(wire
+		(pts
+			(xy 200.66 255.27) (xy 212.09 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "582201ae-2a4e-40b8-b89d-48111d435409")
 	)
 	(wire
 		(pts
@@ -6012,7 +6033,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 255.27) (xy 191.77 246.38)
+			(xy 191.77 246.38) (xy 191.77 256.54)
 		)
 		(stroke
 			(width 0)
@@ -6212,16 +6233,6 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 238.76) (xy 191.77 238.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c0a5f5b-713e-4686-8ac4-27e8738c3f2e")
-	)
-	(wire
-		(pts
 			(xy 107.95 87.63) (xy 110.49 87.63)
 		)
 		(stroke
@@ -6239,16 +6250,6 @@
 			(type default)
 		)
 		(uuid "8d28205b-d79c-45e3-bf06-5329b4627d89")
-	)
-	(wire
-		(pts
-			(xy 191.77 238.76) (xy 191.77 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d6e7f89-9201-4615-aa54-bdb846bd081e")
 	)
 	(wire
 		(pts
@@ -6532,6 +6533,16 @@
 	)
 	(wire
 		(pts
+			(xy 212.09 255.27) (xy 212.09 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b83c8e21-af33-4227-bb2d-9af0c45bf1b5")
+	)
+	(wire
+		(pts
 			(xy 193.04 92.71) (xy 193.04 100.33)
 		)
 		(stroke
@@ -6699,16 +6710,6 @@
 			(type default)
 		)
 		(uuid "c6fce047-6405-41c3-8c59-c7b7726d3779")
-	)
-	(wire
-		(pts
-			(xy 200.66 255.27) (xy 200.66 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c75ec98f-39c7-4eec-963c-d0a898147c75")
 	)
 	(wire
 		(pts
@@ -8602,10 +8603,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2db42db2-02a5-4961-81f0-9074fcba0f35")
 		(property "Reference" "U4"
-			(at 202.8033 236.22 0)
+			(at 202.184 237.744 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8616,7 +8616,7 @@
 			)
 		)
 		(property "Value" "74LS74"
-			(at 202.8033 238.76 0)
+			(at 202.184 239.776 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8637,7 +8637,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "74xx/74hc_hct74.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ls74a.pdf"
 			(at 200.66 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -9611,7 +9611,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "74xx/74ls86.pdf"
+		(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
 			(at 246.38 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -10418,7 +10418,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 200.66 256.54 0)
+		(at 191.77 256.54 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -10429,7 +10429,7 @@
 		(dnp no)
 		(uuid "74299124-c438-4799-b78f-ee72c797ae5f")
 		(property "Reference" "#PWR020"
-			(at 200.66 262.89 0)
+			(at 191.77 262.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10440,7 +10440,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 261.62 0)
+			(at 191.77 261.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10450,7 +10450,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 200.66 256.54 0)
+			(at 191.77 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10461,7 +10461,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 200.66 256.54 0)
+			(at 191.77 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10472,7 +10472,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 200.66 256.54 0)
+			(at 191.77 256.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10663,6 +10663,39 @@
 			)
 		)
 		(property "Description" "Trim-potentiometer"
+			(at 243.84 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "R"
+			(at 243.84 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "POT"
+			(at 243.84 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
 			(at 243.84 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -12313,7 +12346,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "http://www.teslakatalog.cz/MH3ST2.html"
 			(at 151.13 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -12399,7 +12432,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "74xx/74ls86.pdf"
+		(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
 			(at 184.15 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -12515,7 +12548,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "74xx/74ls86.pdf"
+		(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
 			(at 224.79 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -12781,6 +12814,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 200.66 234.95 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c3d57e76-5cd1-4cd3-a3dd-62ded00045bd")
+		(property "Reference" "#PWR021"
+			(at 200.66 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 200.66 229.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 200.66 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85702a8e-b9d0-49fd-a212-62a6c7f7d864")
+		)
+		(instances
+			(project "Turbo_EMO_original"
+				(path "/8aadc097-04ee-45f1-bd12-d51dee6dd5d1"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xx:74LS86")
 		(at 364.49 130.81 0)
 		(mirror x)
@@ -12823,7 +12935,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "74xx/74ls86.pdf"
+		(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
 			(at 364.49 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13134,7 +13246,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "74xx/74hc_hct74.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ls74a.pdf"
 			(at 274.32 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -13849,7 +13961,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "74xx/74hc_hct74.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ls74a.pdf"
 			(at 302.26 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -14239,7 +14351,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "74xx/74ls86.pdf"
+		(property "Datasheet" "https://www.jameco.com/Jameco/Products/ProdDS/48098.pdf"
 			(at 204.47 90.17 0)
 			(hide yes)
 			(show_name no)

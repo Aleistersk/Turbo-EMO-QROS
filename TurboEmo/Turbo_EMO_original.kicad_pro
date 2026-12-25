@@ -259,7 +259,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "v1"
+      "sch_revision": "v1.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -566,7 +566,7 @@
       "field_delimiter": ";",
       "keep_line_breaks": false,
       "keep_tabs": false,
-      "name": "Semicolons",
+      "name": "bodkočiarky",
       "ref_delimiter": ",",
       "ref_range_delimiter": "",
       "string_delimiter": "'"
@@ -704,7 +704,7 @@
         "uuid": "8aadc097-04ee-45f1-bd12-d51dee6dd5d1"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR21",
     "variants": []
   },
   "sheets": [

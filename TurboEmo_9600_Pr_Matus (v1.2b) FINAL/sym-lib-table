@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "TurboEmo_9600_Pr_Matus_Lib") (type "KiCad") (uri "${KIPRJMOD}/LIBS/TurboEmo_9600_Pr_Matus_Lib.kicad_sym") (options "") (descr ""))
+)

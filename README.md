@@ -21,7 +21,8 @@ Version Turbo EMO 9600 v1.2b with switches is inspired and based on a schematic 
 Turbo EMO QROS v4.2 is inspired and based on a schematic of Turbo 9600 interface by EMO-TEAM, PCB design in KiCad by me.
 
 <P>
-Loaders and generators for QROS, QTOS are online on W1K SK/CZ SW sites and locally <A href="./LOADERS">here on GIT</A>.
+Loaders and generators for QROS, QTOS are online on W1K SK/CZ SW sites and locally <A href="./LOADERS">here</A>.<BR>
+Some useful documentation or little manuals You can find <A href="./DOCS">here</A> also.
 
 <P>
 <B>Thanx to:</B><BR>

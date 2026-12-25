@@ -1,6 +1,7 @@
 # Turbo-EMO-QROS
 <B>Slovak Turbo EMO system for ATARI XC12 tape recorder.</B><BR>
 Original schematic and wiring by the Slovak EMO-TEAM LEVICE (Ing. M. Žubor, Ing. P. Višňovský). (<A href="./TurboEMO Original">TurboEMO Original</A>)<BR>
+Designed in KiCAD.<BR>
 <P>
 <B>WARNING: All Turbo EMO projects use old, no-longer-manufactured <A href="./MH3ST2">TESLA MH3ST2</A> schmitt trigger integrated circuits.</B>
 

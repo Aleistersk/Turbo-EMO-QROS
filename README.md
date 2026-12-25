@@ -21,12 +21,17 @@ Version Turbo EMO 9600 v1.2b with switches is inspired and based on a schematic 
 Turbo EMO QROS v4.2 is inspired and based on a schematic of Turbo 9600 interface by EMO-TEAM, PCB design in KiCad by me.
 
 <P>
+Loaders and generators for QROS, QTOS are online on W1K SK/CZ SW sites and locally <A href="./LOADERS">here on GIT</A>.
+
+<P>
 <B>Thanx to:</B><BR>
 - Slovak EMO-TEAM for ATARI Turbo system<BR>
 - Ing. Žubor M. for testing and corrections of my early TurboEMO-QROS PCB designs<BR>
-- Viktor Čech for his scans and ATARI SK+CZ software archive, XC12 with metal flywheel for Turbo EMO Qros instalation and hard testing<BR>
-- Ing. Ladislav Matúš for cartridge, schematics in EAGLE <BR>
-- EMKA user on PL ATARI forum for the schematics of Polish version of Turbo EMO variants with TESLA MH3ST2 modern replacement by 74ls132 <BR>
+- Viktor Čech for his scans and <A href="https://atari.turiecfoto.sk/soft/">ATARI SK+CZ software archive</A>, <BR>
+&nbsp&nbsp XC12 with metal flywheel for Turbo EMO Qros instalation and hard testing<BR>
+- Ing. Ladislav Matúš for QROS loader cartridge, schematics in EAGLE <BR>
+- EMKA user on PL ATARI forum for the schematics of Polish version of Turbo EMO variants with TESLA MH3ST2 replacement by 74ls132 <BR>
+- Project <A href="https://www.atari8.cz/">CALP</A> online web sites 
 <BR>
 <P>
 <B>LICENCE</B><BR>
